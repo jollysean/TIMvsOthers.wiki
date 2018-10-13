@@ -1,1 +1,1 @@
-Author: Prabhat Kumar Singh  [T](https://twitter.com/prabhatkr)
+Author: Prabhat Kumar Singh  [Twitter](https://twitter.com/prabhatkr)

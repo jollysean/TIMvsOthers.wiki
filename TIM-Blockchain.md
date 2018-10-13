@@ -22,5 +22,16 @@ Our TIM Blockchain architecture has been tested to work flawlessly in 36 node se
 
 
 
+| **Technology** | Rating | Remarks |
+| --- | --- | --- |
+| `Security` | 10/10 | PoW is gold standard for DLTs |
+| `Scalability` | 10/10 | Volatile to latency and finality, so cannot scale beyond 1-hop/second |
+| `Decentralisation` | 10/10 | The UTXO model created first ever trust oriented DLT |
+| **Business** | Rating | Remarks |
+| --- | --- | --- |
+| `Sustainability` | 10/10 | PoW is gold standard for DLTs |
+| `IT Efficiency` | 10/10 | PoW is gold standard for DLTs |
+| `Ops Efficiency` | 10/10 | PoW is gold standard for DLTs |
+| `Integrability` | 10/10 | PoW is gold standard for DLTs |
 
 

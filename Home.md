@@ -1,7 +1,7 @@
 Welcome to the TIM vs Others wiki!
 
-1. [Introduction to TIM Blockchain](https://t.me/timcommunity)
-2. Types of blockchain & comparison framework
+1. [Introduction to TIM Blockchain](https://github.com/jollysean/TIMvsOthers/wiki/TIM-Blockchain)
+2. [Types of blockchain & comparison framework](https://github.com/jollysean/TIMvsOthers/wiki/Types-of-blockchain-&-comparison-framework)
 3. TIM vs Bitcoin
 4. TIM vs Ethereum
 5. TIM vs Monero

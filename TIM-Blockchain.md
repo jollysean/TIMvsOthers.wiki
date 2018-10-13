@@ -1,4 +1,4 @@
-[![Join the chat at https://t.me/timcommunity](https://www.talking.im/wp-content/uploads/2018/09/tim.png)](https://t.me/timcommunity) T.I.M is acronym for The Internet of Money.   [![Index](https://s3.amazonaws.com/blog.theos.live/NO86_TOC_logo_color.png | width=100)](https://github.com/jollysean/TIMvsOthers/wiki)
+[![Join the chat at https://t.me/timcommunity](https://www.talking.im/wp-content/uploads/2018/09/tim.png)](https://t.me/timcommunity) T.I.M is acronym for The Internet of Money.   [![Index](https://s3.amazonaws.com/blog.theos.live/NO86_TOC_logo_color.png){:height="36px" width="36px"}](https://github.com/jollysean/TIMvsOthers/wiki)
 
 
 ## Technology   

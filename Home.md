@@ -16,4 +16,4 @@ Welcome to the TIM vs Others wiki!
 14. TIM vs Blockcloud
 15. TIM vs Yumerium
 
-Do you want us to compare any particular project(blockchain)? Ask us in [TIM Telegram community](https://t.me/timcommunity). 
+Do you want us to compare any particular project (blockchain)? Ask us in [TIM Telegram community](https://t.me/timcommunity). 

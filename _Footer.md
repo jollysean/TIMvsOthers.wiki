@@ -1,1 +1,1 @@
-Author: Prabhat Kumar Singh  [Twitter](https://twitter.com/prabhatkr)
+Author: Prabhat Kumar Singh  [Twitter](https://twitter.com/prabhatkr)       Join@Telegram [TIM Telegram community](https://t.me/timcommunity)

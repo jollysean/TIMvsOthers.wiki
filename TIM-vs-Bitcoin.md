@@ -1,6 +1,6 @@
  [![Index](https://s3.amazonaws.com/blog.theos.live/NO86_TOC_logo_color.png#1)](https://github.com/jollysean/TIMvsOthers/wiki)  [![Join the chat at https://t.me/timcommunity](https://www.talking.im/wp-content/uploads/2018/09/tim.png)](https://t.me/timcommunity)  
 
-**About Biitcoin**: As a first truly decentralised crypto, Bitcoin paved the way for imagining newer use and design of cryptocurrencies. The proof of work has become the gold standard to compare security and decentralisation. On the business front, Bitcoin proved that a crypto currency can be a store of value and holding crypto currency is symbol of putting trust. 
+**About Biitcoin**: Bitcoin is **Type-1 Public Blockchain**. As a first truly decentralised crypto, Bitcoin paved the way for imagining newer use and design of cryptocurrencies. The proof of work has become the gold standard to compare security and decentralisation. On the business front, Bitcoin proved that a crypto currency can be a store of value and holding crypto currency is symbol of putting trust. 
 
 
 | **Technology** | Rating | Remarks |

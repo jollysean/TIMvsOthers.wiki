@@ -1,4 +1,4 @@
-T.I.M is acronym for The Internet of Money. 
+[![Join the chat at https://t.me/timcommunity](https://www.talking.im/wp-content/uploads/2018/09/tim.png)](https://t.me/timcommunity) T.I.M is acronym for The Internet of Money. 
 
 ## Technology   
 TIM Blockchain is two layer decentralized ledger with DAG based consensus mechanism called GossipTrust. In every epoch, ephemeral microblocks are created which consists of large number of transactions with very small sized snapshot using a modified hash filter. The actual blocks are formed in top layer by an aggregation of microblocks through partial GossipTrust.

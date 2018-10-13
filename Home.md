@@ -1,1 +1,1 @@
-Welcome to the TIMvsOthers wiki!
+Welcome to the TIM vs Others wiki!

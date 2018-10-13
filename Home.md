@@ -2,8 +2,8 @@ Welcome to the TIM vs Others wiki!
 
 1. [Introduction to TIM Blockchain](https://github.com/jollysean/TIMvsOthers/wiki/TIM-Blockchain)
 2. [Types of blockchain & comparison framework](https://github.com/jollysean/TIMvsOthers/wiki/Types-of-blockchain-&-comparison-framework)
-3. TIM vs Bitcoin
-4. TIM vs Ethereum
+3. [TIM vs Bitcoin](https://github.com/jollysean/TIMvsOthers/wiki/TIM-vs-Bitcoin)
+4. [TIM vs Ethereum](https://github.com/jollysean/TIMvsOthers/wiki/TIM-vs-Ethereum)
 5. TIM vs Monero
 6. TIM vs Nano
 7. TIM vs Zilliqa

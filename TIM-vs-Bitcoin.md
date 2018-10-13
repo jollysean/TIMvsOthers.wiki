@@ -8,6 +8,8 @@
 | `Security` | 10/10 | PoW is gold standard for DLTs |
 | `Scalability` | 1/10 | Volatile to latency and finality, so cannot scale beyond 1-hop/second |
 | `Decentralisation` | 10/10 | The UTXO model created first ever trust oriented DLT |
+
+
 | **Business** | Rating | Remarks |
 | --- | --- | --- |
 | `Sustainability` | 5/10 | PoW is very costly but may survive for very long time as guardian for many others, including, TIM. So it may not sustain business but will sustain for a long time |

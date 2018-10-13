@@ -1,4 +1,4 @@
-TIM is acronym for The Internet of Money. 
+T.I.M is acronym for The Internet of Money. 
 
 ## Technology   
 TIM Blockchain is two layer decentralized ledger with DAG based consensus mechanism called GossipTrust. In every epoch, ephemeral microblocks are created which consists of large number of transactions with very small sized snapshot using a modified hash filter. The actual blocks are formed in top layer by an aggregation of microblocks through partial GossipTrust.
@@ -6,4 +6,9 @@ TIM Blockchain is two layer decentralized ledger with DAG based consensus mechan
 ## Formal verification of protocol
 The true test of protocol is in scale. The proof of work based consensus mechanism is easy to verify without network interaction but any scalable attempt requires network interaction. And DAG based protocols are heavily network dependent, therefore a lot more checks and balances are required to ascertain that the threat distribution is symmetric and that too without burning a lot of resources. When put through such tests, many of the new entrants do not go beyond 20 nodes. We have tested hyperledger and other such claimants and found that quest to high bandwidth needs serious work in that direction.
 Our TIM Blockchain architecture has been tested to work flawlessly in 36 node setup.
+### Security, Scalability & Decentralisation
+**Security**: TIM protocol is completely permissionless. For removing the replay attack vectors, 50% of transaction fees are burnt and rest half goes to superblock miner(top layer). The graph miner(lower layer, microblocks) are awarded 0.01 coins. The **softhash** mechanism is post consensus mechanism to resolve network latency based forking. Latency is a significant factor in peer to peer network scalability. Blockchains like Ethereum and Bitcoin have this problem which limits them to scale. But they can't implement softhash because of proof of work (POW). In **Softhash**, any late comer superblock is disambiguated based on hashing of block data along with prioritising higher transaction block. The timestamping of transactions and a series of transaction signature in gossiptrust, ensures that network has seen the transaction in a given block epoch. Whereas, in POW, the nodes with best hash is predetermined to become a winner, and it would be against consensus to disadvantage them, latency is managed through other means. This was TIM Blockchain is at advantage by not using POW.
+
+
+
 

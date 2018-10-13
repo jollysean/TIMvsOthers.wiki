@@ -1,1 +1,17 @@
 Welcome to the TIM vs Others wiki!
+
+1. Introduction to TIM Blockchain
+2. Types of blockchain & comparison framework
+3. TIM vs Bitcoin
+4. TIM vs Ethereum
+5. TIM vs Monero
+6. TIM vs Nano
+7. TIM vs Zilliqa
+8. TIM vs Coda
+9. TIM vs Hashgraph
+10. TIM vs Hyperledger
+11. TIM vs Lightning Network
+12. TIM vs Plasma
+13. TIM vs Solana
+14. TIM vs Blockcloud
+15. TIM vs 

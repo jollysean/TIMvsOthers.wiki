@@ -24,9 +24,10 @@ Our TIM Blockchain architecture has been tested to work flawlessly in 36 node se
 
 | **Technology** | Rating | Remarks |
 | --- | --- | --- |
-| `Security` | 10/10 | PoW is gold standard for DLTs |
-| `Scalability` | 10/10 | Volatile to latency and finality, so cannot scale beyond 1-hop/second |
-| `Decentralisation` | 10/10 | The UTXO model created first ever trust oriented DLT |
+| `Security` | 10/10 | Modified tx-burn based GossipTrust seems as secure as PoW. Mainnet based developments would provide more frameworks for security fixes |
+| `Scalability` | 10/10 | Highly scalable |
+| `Decentralisation` | 10/10 | Low energy based mining ensures no capex or opex required for mining. This ensures every and any small device can participate in mining. Also every node has same propensity of winning, irrespective of their computing power. |
+
 | **Business** | Rating | Remarks |
 | --- | --- | --- |
 | `Sustainability` | 10/10 | PoW is gold standard for DLTs |

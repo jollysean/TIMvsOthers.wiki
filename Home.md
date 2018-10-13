@@ -1,6 +1,6 @@
 Welcome to the TIM vs Others wiki!
 
-1. Introduction to TIM Blockchain
+1. [Introduction to TIM Blockchain](https://t.me/timcommunity)
 2. Types of blockchain & comparison framework
 3. TIM vs Bitcoin
 4. TIM vs Ethereum
@@ -14,4 +14,6 @@ Welcome to the TIM vs Others wiki!
 12. TIM vs Plasma
 13. TIM vs Solana
 14. TIM vs Blockcloud
-15. TIM vs 
+15. TIM vs Yumerium
+
+Do you want us to compare any particular project(blockchain)? Ask us in [TIM Telegram community](https://t.me/timcommunity). 

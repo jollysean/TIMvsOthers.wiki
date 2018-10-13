@@ -10,7 +10,7 @@
 | `Decentralisation` | 10/10 | The UTXO model created first ever trust oriented DLT |
 | **Business** | Rating | Remarks |
 | --- | --- | --- |
-| `Sustainability` | 1/10 | PoW is gold standard for DLTs |
-| `IT Efficiency` | 1/10 | PoW is gold standard for DLTs |
-| `Ops Efficiency` | 10/10 | PoW is gold standard for DLTs |
-| `Integrability` | 5/10 | PoW is gold standard for DLTs |
+| `Sustainability` | 5/10 | PoW is very costly but may survive for very long time as guardian for many others, including, TIM. So it may not sustain business but will sustain for a long time |
+| `IT Efficiency` | 3/10 | Bitcoin apps and dapps are very much limited in functionalities. |
+| `Ops Efficiency` | 1/10 | Bitcoins are very costly to build businesses by staking or transacting  |
+| `Integrability` | 5/10 | Bitcoins have atomic swaps, offchain api and limited onchain support for enterprise integration frameworks like SOA  |

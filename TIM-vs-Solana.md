@@ -1,18 +1,18 @@
  [![Index](https://s3.amazonaws.com/blog.theos.live/NO86_TOC_logo_color.png#1)](https://github.com/jollysean/TIMvsOthers/wiki)  [![Join the chat at https://t.me/timcommunity](https://www.talking.im/wp-content/uploads/2018/09/tim.png)](https://t.me/timcommunity)  
 
-**About x**: x is **Type-x x Blockchain**. Its developers introduced . x paved the way for . x. On the business front, x has occupied the place of a x. x. 
+**About Solana**: Solana is **Type-2 semi-private Blockchain**. Its developers introduced Proof of History as an alternative for lamport's timestamp. Solana paved the way for signature based masternodes. Although atomic clocks are very much essential to fulfill the alternatives for lamport's timestamping mechanism. On the business front, solana is yet to reveal applicability other than Solana tokens. 
 
 
 | **Technology** | Rating | Remarks |
 | --- | --- | --- |
-| `Security` | x/10 | x. |
-| `Scalability` | x/10 | x. |
-| `Decentralisation` | x/10 | x. |
+| `Security` | 2/10 | Unclear. |
+| `Scalability` | 2/10 | NA. |
+| `Decentralisation` | 2/10 | NA. |
 
 
 | **Business** | Rating | Remarks |
 | --- | --- | --- |
-| `Sustainability` | x/10 | x. |
-| `IT Efficiency` | x/10 | x. |
-| `Ops Efficiency` | x/10 | x.  |
-| `Integrability` | x/10 | x.  |
+| `Sustainability` | 1/10 | NA. |
+| `IT Efficiency` | 1/10 | NA. |
+| `Ops Efficiency` | 1/10 | NA.  |
+| `Integrability` | 1/10 | NA.  |

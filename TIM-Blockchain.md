@@ -30,9 +30,9 @@ Our TIM Blockchain architecture has been tested to work flawlessly in 36 node se
 
 | **Business** | Rating | Remarks |
 | --- | --- | --- |
-| `Sustainability` | 10/10 | PoW is gold standard for DLTs |
-| `IT Efficiency` | 10/10 | PoW is gold standard for DLTs |
-| `Ops Efficiency` | 10/10 | PoW is gold standard for DLTs |
-| `Integrability` | 10/10 | PoW is gold standard for DLTs |
+| `Sustainability` | 10/10 | Consensus mechanism is very cost efficient to sustain huge transaction demands without breaching economics or operational factors |
+| `IT Efficiency` | 10/10 | Dapps and Apps can have variety of features due to support for many languages and  |
+| `Ops Efficiency` | 10/10 | TIMs have economic efficiency as only 50 coins need to be staked |
+| `Integrability` | 10/10 | Atomic swaps, offchain api and full onchain support for enterprise integration frameworks like SOA & security framework like OWASP |
 
 

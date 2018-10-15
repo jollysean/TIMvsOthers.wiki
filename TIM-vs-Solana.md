@@ -16,3 +16,5 @@
 | `IT Efficiency` | 1/10 | NA. |
 | `Ops Efficiency` | 1/10 | NA.  |
 | `Integrability` | 1/10 | NA.  |
+
+**Question/Challenges**: What are the transactional costs? How to get tokens to bear that cost? What is role of clocks and what is the clock sync mechanism? Do all nodes get 710K Transactions in every epoch, which is in fraction of second? 
